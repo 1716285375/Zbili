@@ -3,6 +3,8 @@ const fs = require('fs');
 const path = require('path');
 const { parseSubtitleString } = require('./utils');
 
+require('dotenv').config();
+
 // 从环境变量读取，并提供默认值
 const DEFAULT_PORT = process.env.DEFAULT_PORT || 3000;
 const DEFAULT_SCRIPT_PATH = process.env.DEFAULT_SCRIPT_PATH || './datas/zimu_scripts';
