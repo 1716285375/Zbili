@@ -3,9 +3,10 @@ const fs = require('fs');
 const path = require('path');
 const { parseSubtitleString } = require('./utils');
 
-const DEFAULT_PORT = 3000;
-const DEFAULT_SCRIPT_PATH = './datas/zimu_scripts'
-const DEFAULT_SCRIPT_GPT_TXT_PATH = './datas/zimu_gpt_txt'
+// 从环境变量读取，并提供默认值
+const DEFAULT_PORT = process.env.DEFAULT_PORT || 3000;
+const DEFAULT_SCRIPT_PATH = process.env.DEFAULT_SCRIPT_PATH || './datas/zimu_scripts';
+const DEFAULT_SCRIPT_GPT_TXT_PATH = process.env.DEFAULT_SCRIPT_GPT_TXT_PATH || './datas/zimu_gpt_txt';
 
 const server = http.createServer((req, res) => {
     // 允许跨域（仅测试）
